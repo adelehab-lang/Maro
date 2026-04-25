@@ -1,0 +1,61 @@
+﻿@using Canteen_Order_Management_System.View_Model
+@model OrderVM
+
+<h2>Create Order</h2>
+
+<form asp-action="Create" method="post">
+
+    <div>
+        <label>Date</label>
+        <input asp-for="OrderDateTime" type="datetime-local" />
+    </div>
+    
+    <div>
+        <label>Status</label>
+        <input asp-for="Status"/>
+    </div>
+
+    <div>
+        <label>Total Price</label>
+        <input asp-for="TotalPrice" />
+    </div>
+
+    <!-- User -->
+    <div>
+        <label>User</label>
+        <select asp-for="UserId">
+            <option value="">--Select User--</option>
+            @foreach (var u in Model.users)
+            {
+                <option value="@u.Id">@u.Name</option>
+            }
+        </select>
+    </div>
+
+    <!-- Staff -->
+    <div>
+        <label>Staff</label>
+        <select asp-for="StaffId">
+            <option value="">--Select Staff--</option>
+            @foreach (var s in Model.StaffItems)
+            {
+                <option value="@s.Id">@s.Name</option>
+            }
+        </select>
+    </div>
+
+    <!-- Food -->
+    <div>
+        <label>Food Item</label>
+        <select asp-for="FoodItemId">
+            <option value="">--Select Food--</option>
+            @foreach (var f in Model.foodItems)
+            {
+                <option value="@f.Id">@f.Name</option>
+            }
+        </select>
+    </div>
+
+    <br />
+    <button type="submit">Create</button>
+</form>

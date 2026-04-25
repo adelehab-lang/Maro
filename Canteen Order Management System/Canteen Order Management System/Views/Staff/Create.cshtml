@@ -1,0 +1,41 @@
+﻿@using Canteen_Order_Management_System.View_Model
+@model StaffVM
+
+<h2>Create Staff</h2>
+
+<form asp-action="Create" method="post">
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Job Title</label>
+        <input asp-for="JobTitle" />
+    </div>
+
+    <div>
+        <label>Phone</label>
+        <input asp-for="Phone" />
+    </div>
+
+    <div>
+        <label>Status</label>
+        <input asp-for="Status" />
+    </div>
+
+    <div>
+        <label>User (Admin)</label>
+        <select asp-for="UserId">
+            <option value="">-- Select Admin --</option>
+            @foreach (var u in Model.users)
+            {
+                <option value="@u.Id">@u.Name</option>
+            }
+        </select>
+    </div>
+
+    <br />
+    <button type="submit">Create</button>
+</form>

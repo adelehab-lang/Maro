@@ -1,0 +1,38 @@
+﻿@model List<FoodItem>
+@{
+    ViewData["Title"] = "List FoodItem";
+}
+
+<a asp-action="Create">Create FoodItem</a>
+
+<h2>FoodItem List</h2>
+
+<table class="table"  border="1">
+    <thead>
+        <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Category</th>
+        <th>Created By</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var F in Model)
+        {
+            <tr>
+            <td>@F.Id</td>
+            <td>@F.Name</td>
+            <td>@F.Price</td>
+            <td>@F.Category</td>
+            <td>@F.User?.Name</td>
+            <td>
+                <a asp-action="Edit" asp-route-Id="@F.Id">Edit</a> |
+                <form asp-action="Delete" asp-route-Id="@F.Id" method="post" >
+                    <button type="submit">Delete</button>
+                </form>
+            </td>
+            </tr>
+        }
+    </tbody>
+</table>

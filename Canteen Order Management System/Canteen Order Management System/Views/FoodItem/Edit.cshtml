@@ -1,0 +1,38 @@
+﻿@using Canteen_Order_Management_System.View_Model
+@model FoodItemVM
+
+@{
+    ViewData["Title"] = "Edit FoodItem";
+}
+
+<h2> Edit FoodItem</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label asp-for="Price"></label>
+        <input asp-for="Price" />
+    </div>
+    <div>
+        <label asp-for="Category"></label>
+        <input asp-for="Category" />
+    </div>
+    <div>
+        <label>User (Admin)</label>
+        <select asp-for="UserId">
+            <option value="">--Select Admin--</option>
+            @foreach (var F in Model.users)
+            {
+                <option value="@F.Id">@F.Name</option>
+            }
+        </select>
+    </div>
+    <br />
+    <button type="submit">Edit</button>
+</form>

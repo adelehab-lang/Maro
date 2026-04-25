@@ -1,0 +1,39 @@
+﻿@model List<Order>
+
+<h2>Orders List</h2>
+
+<a asp-action="Create">Create Order</a>
+
+<table border="1" style="width:100%; margin-top:20px;">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Total Price</th>
+            <th>User</th>
+            <th>Staff</th>
+            <th>Food Item</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.OrderDateTime</td>
+                <td>@item.TotalPrice</td>
+                <td>@item.User?.Name</td>
+                <td>@item.Staff?.Name</td>
+                <td>@item.FoodItem?.Name</td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+
+                    <form asp-action="Delete" asp-route-id="@item.Id" method="post" style="display:inline;">
+                        <button type="submit">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

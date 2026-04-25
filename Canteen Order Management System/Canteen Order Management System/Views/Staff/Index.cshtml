@@ -1,0 +1,42 @@
+﻿@using Canteen_Order_Management_System.View_Model
+@model List<Staff>
+
+<h2>Staff List</h2>
+
+<a asp-action="Create">Add Staff</a>
+
+<table border="1" style="width:100%; margin-top:20px;">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Job Title</th>
+            <th>Phone</th>
+            <th>Status</th>
+            <th>Created By</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.JobTitle</td>
+                <td>@item.Phone</td>
+                <td>@item.Status</td>
+                <td>@item.User?.Name</td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+
+                    <form asp-action="Delete" asp-route-id="@item.Id" method="post" style="display:inline;"> |
+                        <button type="submit">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

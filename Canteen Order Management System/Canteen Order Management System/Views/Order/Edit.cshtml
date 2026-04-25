@@ -1,0 +1,66 @@
+﻿@model Canteen_Order_Management_System.View_Model.OrderVM
+
+<h2>Edit Order</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label>Date</label>
+        <input asp-for="OrderDateTime" type="datetime-local" />
+    </div>
+
+    <div>
+        <label>Status</label>
+        <input asp-for="Status" />
+    </div>
+
+    <div>
+        <label>Total Price</label>
+        <input asp-for="TotalPrice" />
+    </div>
+
+    <!-- User -->
+    <div>
+        <label>User</label>
+        <select asp-for="UserId">
+            @foreach (var u in Model.users)
+            {
+                <option value="@u.Id" selected="@(u.Id == Model.UserId)">
+                    @u.Name
+                </option>
+            }
+        </select>
+    </div>
+
+    <!-- Staff -->
+    <div>
+        <label>Staff</label>
+        <select asp-for="StaffId">
+            @foreach (var s in Model.StaffItems)
+            {
+                <option value="@s.Id" selected="@(s.Id == Model.StaffId)">
+                    @s.Name
+                </option>
+            }
+        </select>
+    </div>
+
+    <!-- Food -->
+    <div>
+        <label>Food Item</label>
+        <select asp-for="FoodItemId">
+            @foreach (var f in Model.foodItems)
+            {
+                <option value="@f.Id" selected="@(f.Id == Model.FoodItemId)">
+                    @f.Name
+                </option>
+            }
+        </select>
+    </div>
+    
+
+    <br />
+    <button type="submit">Update</button>
+</form>

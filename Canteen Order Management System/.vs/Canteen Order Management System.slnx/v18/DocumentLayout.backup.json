@@ -1,0 +1,570 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\controllers\\fooditemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\controllers\\fooditemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\repos\\imlamention\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\repos\\imlamention\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\repos\\imlamention\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\repos\\imlamention\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\view model\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\view model\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Canteen_Order_Management_System/True/SqlTable/dbo.Orders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\repos\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\repos\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\staff\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\staff\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\staff\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\staff\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Migrations\\20260424173125_System.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Canteen Order Management System\\Migrations\\20260424173125_System.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\view model\\fooditemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\view model\\fooditemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\fooditem\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\fooditem\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\fooditem\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\fooditem\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\repos\\imlamention\\fooditemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\repos\\imlamention\\fooditemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\fooditem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\fooditem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\staff\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\staff\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\view model\\staffvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\view model\\staffvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\repos\\interfaces\\ifooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\repos\\interfaces\\ifooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\repos\\interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\repos\\interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|c:\\users\\elkholey\\onedrive\\desktop\\canteen order management system\\canteen order management system\\migrations\\20260424173237_system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C64B9E8F-BD58-2239-176A-850C52CA7891}|Canteen Order Management System\\Canteen Order Management System.csproj|solutionrelative:canteen order management system\\migrations\\20260424173237_system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FoodItemVM.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\View Model\\FoodItemVM.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\View Model\\FoodItemVM.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\View Model\\FoodItemVM.cs",
+              "RelativeToolTip": "Canteen Order Management System\\View Model\\FoodItemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:47:40.73Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "dbo.Orders.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Canteen_Order_Management_System/True/SqlTable/dbo.Orders.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Canteen_Order_Management_System/True/SqlTable/dbo.Orders.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-24T18:26:05.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Order\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Order\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Order\\Edit.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Order\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T17:59:27.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T17:47:42.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T17:46:42.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T17:45:08.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260424173237_System.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Migrations\\20260424173237_System.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Migrations\\20260424173237_System.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Migrations\\20260424173237_System.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Migrations\\20260424173237_System.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T17:32:37.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260424173125_System.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Migrations\\20260424173125_System.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Migrations\\20260424173125_System.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Migrations\\20260424173125_System.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Migrations\\20260424173125_System.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T17:31:25.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCQAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:17:22.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\FoodItem\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\FoodItem\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\FoodItem\\Edit.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\FoodItem\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T12:52:15.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\FoodItem\\Create.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\FoodItem\\Create.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\FoodItem\\Create.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\FoodItem\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T12:39:11.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\FoodItem\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\FoodItem\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\FoodItem\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\FoodItem\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T12:24:07.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderVM.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\View Model\\OrderVM.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\View Model\\OrderVM.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\View Model\\OrderVM.cs",
+              "RelativeToolTip": "Canteen Order Management System\\View Model\\OrderVM.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T12:21:36.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Imlamention\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Repos\\Imlamention\\OrderRepo.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Imlamention\\OrderRepo.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Repos\\Imlamention\\OrderRepo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwBsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T12:14:21.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IOrder.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Interfaces\\IOrder.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Repos\\Interfaces\\IOrder.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Interfaces\\IOrder.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Repos\\Interfaces\\IOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T12:12:46.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FoodItemController.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\FoodItemController.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Controllers\\FoodItemController.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\FoodItemController.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Controllers\\FoodItemController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwBYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:42:18.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FoodItemRepo.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Imlamention\\FoodItemRepo.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Repos\\Imlamention\\FoodItemRepo.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Imlamention\\FoodItemRepo.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Repos\\Imlamention\\FoodItemRepo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:34:47.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IFoodItem.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Interfaces\\IFoodItem.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Repos\\Interfaces\\IFoodItem.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Interfaces\\IFoodItem.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Repos\\Interfaces\\IFoodItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:33:14.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T21:18:07.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T21:01:18.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T20:56:27.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Staff\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Staff\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Staff\\Edit.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Staff\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T20:55:21.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Staff\\Create.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Staff\\Create.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Staff\\Create.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Staff\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T20:54:25.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Staff\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\Staff\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\Staff\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\Staff\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T20:49:48.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T20:32:27.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Models\\Order.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Models\\Order.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T20:31:41.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StaffVM.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\View Model\\StaffVM.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\View Model\\StaffVM.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\View Model\\StaffVM.cs",
+              "RelativeToolTip": "Canteen Order Management System\\View Model\\StaffVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T20:24:19.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StaffRepo.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Imlamention\\StaffRepo.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Repos\\Imlamention\\StaffRepo.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Imlamention\\StaffRepo.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Repos\\Imlamention\\StaffRepo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T20:14:51.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IStaff.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Interfaces\\IStaff.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Repos\\Interfaces\\IStaff.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Repos\\Interfaces\\IStaff.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Repos\\Interfaces\\IStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T20:12:54.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Program.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Program.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T19:46:14.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\User\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\User\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T19:44:27.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\User\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T19:40:33.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Canteen Order Management System\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T19:27:41.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Canteen Order Management System\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\elkholey\\OneDrive\\Desktop\\Canteen Order Management System\\Canteen Order Management System\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Canteen Order Management System\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T19:17:40.791Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
